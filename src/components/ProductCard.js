@@ -1,0 +1,19 @@
+import React from "react";
+
+const ProductCard = ({ product, addToCart }) => {
+  return (
+    <div className="card">
+      <img src={product.image} alt={product.name} />
+
+      <h4>{product.name}</h4>
+      <p>₹{product.price}</p>
+
+      {/* ONLY THIS BUTTON WORKS */}
+      <button onClick={() => addToCart(product)}>
+        Add to Cart
+      </button>
+    </div>
+  );
+};
+
+export default ProductCard;
